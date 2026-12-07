@@ -1,0 +1,3 @@
+[submodule "com.kaheetonaa.vl53l1x/VL53L1X"]
+	path = com.kaheetonaa.vl53l1x/VL53L1X
+	url = https://github.com/Midnight-Owl-1/VL53L1X-for-Micropython.git
