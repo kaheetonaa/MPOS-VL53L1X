@@ -1,0 +1,2 @@
+find com.kaheetonaa.vl53l1x -exec touch -t 202501010000.00 \{\} \\;\
+(find com.kaheetonaa.vl53l1x -type d; find com.kaheetonaa.vl53l1x -type f) | sort | TZ=CET zip -X -r -0 com.kaheetonaa.vl53l1x_1.0.0.mpk -@\
